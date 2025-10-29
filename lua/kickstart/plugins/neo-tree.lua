@@ -12,13 +12,12 @@ return {
   lazy = false,
   keys = {
     { '<leader>n', ':Neotree reveal<CR>', desc = 'NeoTree reveal', silent = true },
+    { '<leader>d', ':Neotree close<CR>', desc = 'NeoTree close', silent = true }, -- close only when focus is on file
   },
   opts = {
     filesystem = {
       window = {
-        mappings = {
-          ['<leader>n'] = 'close_window',
-        },
+        mappings = {},
       },
     },
   },
