@@ -39,7 +39,7 @@ require('lazy').setup({
   require 'kickstart.plugins.blink-cmp',
 
   -- IMPLEMENT TOKYO NIGHT COLORSCHEME
-  require 'kickstart.plugins.tokyonight',
+  require 'kickstart.plugins.colorscheme',
 
   -- IMPLEMENT TODO-COMMENTS
   require 'kickstart.plugins.todo-comments',
