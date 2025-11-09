@@ -56,7 +56,11 @@ require('lazy').setup({
   -- IMPLEMENT MARKVIEW
   require 'kickstart.plugins.markview',
 
+  -- IMPLEMENT TOGGLETERM
   require 'kickstart.plugins.toggleterm',
+
+  -- IMPLEMENT TREESJ
+  require 'kickstart.plugins.treesj',
 
   -- The following comments only work if you have downloaded the kickstart repo, not just copy pasted the
   -- init.lua. If you want these files, they are in the repository, so you can just download them and
